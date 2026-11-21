@@ -123,6 +123,11 @@ FutureResult<> CryFsBackend::mount(const Device &device, const MountPoint &mount
 
         const auto exitCode = (ExitCode)process->exitCode();
 
+        // CryFS uses the wrong password exit code also when it can't parse the
+        // config file at all, and only mentions the parsing error in its output
+        const auto configPath = device.data() + QStringLiteral("/cryfs.config");
+        const bool configDamaged = err.contains("Error deserializing outer configuration");
+
         auto upgradeFileSystem = [this, device, mountPoint, payload] {
             const auto upgrade =
                 QMessageBox::Yes
@@ -153,9 +158,15 @@ FutureResult<> CryFsBackend::mount(const Device &device, const MountPoint &mount
             (process->exitStatus() == QProcess::NormalExit && exitCode == ExitCode::Success) ?
                 Result<>::success() :
 
+            (exitCode == ExitCode::WrongPassword && configDamaged) ?
+                Result<>::error(Error::BackendError,
+                                xi18nc("@info", "The CryFS configuration file <filename>%1</filename> is damaged", configPath),
+                                out, err) :
+
             exitCode == ExitCode::WrongPassword ?
                 Result<>::error(Error::BackendError,
-                                i18n("You entered the wrong password")) :
+                                xi18nc("@info", "Make sure you entered the right password. If you’re sure you did, check the CryFS configuration file <filename>%1</filename> for damage", configPath),
+                                out, err) :
 
             exitCode == ExitCode::TooNewFilesystemFormat ?
                 Result<>::error(Error::BackendError,
