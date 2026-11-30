@@ -188,7 +188,7 @@ FutureResult<> CryFsBackend::validateBackend()
     // and whether the user has permissions to run them
     return collect(checkVersion(cryfs({"--version"}), std::make_tuple(0, 9, 9)), checkVersion(fusermount({"--version"}), std::make_tuple(2, 9, 7)))
 
-        | transform([this](const QPair<bool, QString> &cryfs, const QPair<bool, QString> &fusermount) {
+        | transform([this](const std::pair<bool, QString> &cryfs, const std::pair<bool, QString> &fusermount) {
                bool success = cryfs.first && fusermount.first;
                QString message = formatMessageLine("cryfs", cryfs) + formatMessageLine("fusermount", fusermount);
 

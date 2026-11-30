@@ -78,7 +78,7 @@ FutureResult<> EncFsBackend::validateBackend()
                    checkVersion(encfsctl({"--version"}), std::make_tuple(1, 9, 1)),
                    checkVersion(fusermount({"--version"}), std::make_tuple(2, 9, 7)))
 
-        | transform([this](const QPair<bool, QString> &encfs, const QPair<bool, QString> &encfsctl, const QPair<bool, QString> &fusermount) {
+        | transform([this](const std::pair<bool, QString> &encfs, const std::pair<bool, QString> &encfsctl, const std::pair<bool, QString> &fusermount) {
                bool success = encfs.first && encfsctl.first && fusermount.first;
                QString message = formatMessageLine("encfs", encfs) + formatMessageLine("encfsctl", encfsctl) + formatMessageLine("fusermount", fusermount);
 

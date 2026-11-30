@@ -49,7 +49,7 @@ public:
 
     static Ptr instance(const QString &backend);
 
-    QString formatMessageLine(const QString &command, const QPair<bool, QString> &result) const;
+    QString formatMessageLine(const QString &command, const std::pair<bool, QString> &result) const;
 
     static inline bool directoryExists(const QString &path)
     {
