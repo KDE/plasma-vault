@@ -36,7 +36,7 @@ Backend::Ptr Backend::instance(const QString &backend)
                                                 /* unknown backend */ nullptr;
 }
 
-QString Backend::formatMessageLine(const QString &command, const QPair<bool, QString> &result) const
+QString Backend::formatMessageLine(const QString &command, const std::pair<bool, QString> &result) const
 {
     const auto valid = result.first;
     const auto message = result.second;

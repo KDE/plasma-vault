@@ -141,7 +141,7 @@ FutureResult<> GocryptfsBackend::validateBackend()
 
         return makeFuture(process, [=](QProcess *process) {
             if (process->exitStatus() != QProcess::NormalExit) {
-                return qMakePair(false, i18n("Failed to execute"));
+                return std::make_pair(false, i18n("Failed to execute"));
             }
 
             // We don't care about the minor version for gocryptfs
@@ -151,7 +151,7 @@ FutureResult<> GocryptfsBackend::validateBackend()
             const auto err = process->readAllStandardError();
 
             if (out.isEmpty() && err.isEmpty()) {
-                return qMakePair(false, i18n("Unable to detect the version"));
+                return std::make_pair(false, i18n("Unable to detect the version"));
             }
 
             // gocryptfs prints out several versions separated by semicolons
@@ -160,24 +160,25 @@ FutureResult<> GocryptfsBackend::validateBackend()
             const auto gocryptfsVersionString = (out + err).split(';').at(0);
 
             if (!gocryptfsVersionString.startsWith("gocryptfs")) {
-                return qMakePair(false, i18n("Unable to detect the version, the version string is invalid"));
+                return std::make_pair(false, i18n("Unable to detect the version, the version string is invalid"));
             }
 
             const auto matches = versionMatcher.match(gocryptfsVersionString);
 
             if (!matches.hasMatch()) {
-                return qMakePair(false, i18n("Unable to detect the version"));
+                return std::make_pair(false, i18n("Unable to detect the version"));
             }
 
             const auto matchedVersion = std::make_tuple(matches.captured(1).toInt(), matches.captured(2).toInt());
 
             if (matchedVersion < requiredVersion) {
                 // Bad version, we need to notify the world
-                return qMakePair(false,
-                                 i18n("Wrong version installed. The required version is %1.%2", std::get<0>(requiredVersion), std::get<1>(requiredVersion)));
+                return std::make_pair(
+                    false,
+                    i18n("Wrong version installed. The required version is %1.%2", std::get<0>(requiredVersion), std::get<1>(requiredVersion)));
             }
 
-            return qMakePair(true, i18n("Correct version found"));
+            return std::make_pair(true, i18n("Correct version found"));
         });
     };
 
@@ -185,7 +186,7 @@ FutureResult<> GocryptfsBackend::validateBackend()
     // and whether the user has permissions to run them
     return collect(customCheckVersion(gocryptfs({"--version"}), std::make_tuple(1, 8)), checkVersion(fusermount({"--version"}), std::make_tuple(2, 9, 7)))
 
-        | transform([this](const QPair<bool, QString> &gocryptfs, const QPair<bool, QString> &fusermount) {
+        | transform([this](const std::pair<bool, QString> &gocryptfs, const std::pair<bool, QString> &fusermount) {
                bool success = gocryptfs.first && fusermount.first;
                QString message = formatMessageLine("gocryptfs", gocryptfs) + formatMessageLine("fusermount", fusermount);
 

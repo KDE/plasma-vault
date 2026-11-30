@@ -183,13 +183,13 @@ FutureResult<> FuseBackend::dismantle(const Device &device, const MountPoint &mo
     });
 }
 
-QFuture<QPair<bool, QString>> FuseBackend::checkVersion(QProcess *process, const std::tuple<int, int, int> &requiredVersion) const
+QFuture<std::pair<bool, QString>> FuseBackend::checkVersion(QProcess *process, const std::tuple<int, int, int> &requiredVersion) const
 {
     using namespace AsynQt::operators;
 
     return makeFuture(process, [=](QProcess *process) {
         if (process->exitStatus() != QProcess::NormalExit) {
-            return qMakePair(false, i18n("Failed to execute"));
+            return std::make_pair(false, i18n("Failed to execute"));
         }
 
         QRegularExpression versionMatcher("([0-9]+)[.]([0-9]+)[.]([0-9]+)");
@@ -201,21 +201,21 @@ QFuture<QPair<bool, QString>> FuseBackend::checkVersion(QProcess *process, const
         const auto matches = versionMatcher.match(all);
 
         if (!matches.hasMatch()) {
-            return qMakePair(false, i18n("Unable to detect the version"));
+            return std::make_pair(false, i18n("Unable to detect the version"));
         }
 
         const auto matchedVersion = std::make_tuple(matches.captured(1).toInt(), matches.captured(2).toInt(), matches.captured(3).toInt());
 
         if (matchedVersion < requiredVersion) {
             // Bad version, we need to notify the world
-            return qMakePair(false,
-                             i18n("Wrong version installed. The required version is %1.%2.%3",
-                                  std::get<0>(requiredVersion),
-                                  std::get<1>(requiredVersion),
-                                  std::get<2>(requiredVersion)));
+            return std::make_pair(false,
+                                  i18n("Wrong version installed. The required version is %1.%2.%3",
+                                       std::get<0>(requiredVersion),
+                                       std::get<1>(requiredVersion),
+                                       std::get<2>(requiredVersion)));
         }
 
-        return qMakePair(true, i18n("Correct version found"));
+        return std::make_pair(true, i18n("Correct version found"));
     });
 }
 
