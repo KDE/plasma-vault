@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasmavault-kde\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 03:00+0000\n"
-"PO-Revision-Date: 2026-11-26 18:14+0300\n"
+"PO-Revision-Date: 2026-12-03 21:02+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -130,7 +130,7 @@ msgstr "Sürüm algılanamıyor"
 #: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:163
 #, kde-format
 msgid "Unable to detect the version, the version string is invalid"
-msgstr "Sürüm algılanamıyor, sürüm dizisi geçersiz"
+msgstr "Sürüm algılanamıyor, sürüm dizgesi geçersiz"
 
 #: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:177
 #, kde-format
