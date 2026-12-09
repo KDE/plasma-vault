@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 03:00+0000\n"
+"POT-Creation-Date: 2026-12-09 01:09+0000\n"
 "PO-Revision-Date: 2025-09-20 21:43+0200\n"
 "Last-Translator: Luigi Toscano <luigi.toscano@tiscali.it>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -137,12 +137,12 @@ msgstr "Impossibile rilevare la versione"
 msgid "Unable to detect the version, the version string is invalid"
 msgstr "Impossibile rilevare la versione, la stringa di versione non è valida"
 
-#: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:177
+#: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:178
 #, kde-format
 msgid "Wrong version installed. The required version is %1.%2"
 msgstr "È installata una versione non corretta. La versione richiesta è %1.%2"
 
-#: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:180
+#: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:181
 #: kded/engine/fusebackend_p.cpp:218
 #, kde-format
 msgid "Correct version found"

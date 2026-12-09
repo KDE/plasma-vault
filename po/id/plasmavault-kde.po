@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-vault\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 03:00+0000\n"
+"POT-Creation-Date: 2026-12-09 01:09+0000\n"
 "PO-Revision-Date: 2022-09-20 21:15+0700\n"
 "Last-Translator: Linerly <linerly@protonmail.com>\n"
 "Language-Team: Indonesian <kde-i18n-doc@kde.org>\n"
@@ -144,13 +144,13 @@ msgstr "Tidak bisa mendeteksi versinya"
 msgid "Unable to detect the version, the version string is invalid"
 msgstr "Tidak bisa mendeteksi versinya"
 
-#: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:177
+#: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:178
 #, fuzzy, kde-format
 #| msgid "Wrong version installed. The required version is %1.%2.%3"
 msgid "Wrong version installed. The required version is %1.%2"
 msgstr "Versi yang terinstal salah. Versi yang diperlukan adalah %1.%2.%3"
 
-#: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:180
+#: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:181
 #: kded/engine/fusebackend_p.cpp:218
 #, kde-format
 msgid "Correct version found"

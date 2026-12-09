@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-vault\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 03:00+0000\n"
+"POT-Creation-Date: 2026-12-09 01:09+0000\n"
 "PO-Revision-Date: 2025-10-16 13:13+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
 "Language-Team: Icelandic\n"
@@ -135,12 +135,12 @@ msgstr "Get ekki greint útgáfuna"
 msgid "Unable to detect the version, the version string is invalid"
 msgstr "Get ekki greint útgáfuna, útgáfustrengurinn er ógildur"
 
-#: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:177
+#: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:178
 #, kde-format
 msgid "Wrong version installed. The required version is %1.%2"
 msgstr "Röng útgáfa uppsett. Útgáfan sem er krafist er %1.%2"
 
-#: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:180
+#: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:181
 #: kded/engine/fusebackend_p.cpp:218
 #, kde-format
 msgid "Correct version found"

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 03:00+0000\n"
+"POT-Creation-Date: 2026-12-09 01:09+0000\n"
 "PO-Revision-Date: 2026-11-29 14:57+0200\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -144,13 +144,13 @@ msgid "Unable to detect the version, the version string is invalid"
 msgstr ""
 "Αδυναμία ανίχνευσης έκδοσης, η συμβολοσειρά της έκδοσης δεν είναι έγκυρη"
 
-#: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:177
+#: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:178
 #, kde-format
 msgid "Wrong version installed. The required version is %1.%2"
 msgstr ""
 "Έχει εγκατασταθεί λανθασμένη έκδοση. Η απαιτούμενη έκδοση είναι η %1.%2"
 
-#: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:180
+#: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:181
 #: kded/engine/fusebackend_p.cpp:218
 #, kde-format
 msgid "Correct version found"
