@@ -27,7 +27,6 @@ add_library(org.kde.plasma.vault MODULE
 
 target_link_libraries(org.kde.plasma.vault
     Qt::DBus
-    Qt::Gui
 
     KF6::I18n
 
