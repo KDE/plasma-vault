@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-vault\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:09+0000\n"
+"POT-Creation-Date: 2026-12-11 01:08+0000\n"
 "PO-Revision-Date: 2025-10-19 23:01+0100\n"
 "Last-Translator: Sergiu Bivol <sergiu@cip.md>\n"
 "Language-Team: Romanian <kde-i18n-ro@kde.org>\n"
@@ -43,12 +43,12 @@ msgstr "%1: %2"
 msgid "Failed to create directories, check your permissions"
 msgstr "Crearea dosarelor a eșuat, verificați-vă permisiunile"
 
-#: kded/engine/backends/cryfs/cryfsbackend.cpp:131
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:136
 #, kde-format
 msgid "Upgrade the vault?"
 msgstr "Înnoiți bolta?"
 
-#: kded/engine/backends/cryfs/cryfsbackend.cpp:132
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:137
 #, kde-format
 msgid ""
 "This vault was created with an older version of cryfs and needs to be "
@@ -67,7 +67,7 @@ msgstr ""
 "\n"
 "Doriți să faceți înnoirea acum?"
 
-#: kded/engine/backends/cryfs/cryfsbackend.cpp:136
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:141
 #, kde-format
 msgid ""
 "The vault needs to be upgraded before it can be unlocked with this version "
@@ -76,24 +76,33 @@ msgstr ""
 "Bolta trebuie înnoită pentru a putea fi descuiată cu această versiune de "
 "CryFS"
 
-#: kded/engine/backends/cryfs/cryfsbackend.cpp:150
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:155
 #: kded/engine/fusebackend_p.cpp:45
 #, kde-format
 msgid "The mount point directory is not empty; refusing to unlock the vault"
 msgstr "Dosarul punctului de montare nu e gol, se refuză descuierea boltei"
 
-#: kded/engine/backends/cryfs/cryfsbackend.cpp:158
-#, kde-format
-msgid "You entered the wrong password"
-msgstr "Ați introdus parola greșită"
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:163
+#, kde-kuit-format
+msgctxt "@info"
+msgid "The CryFS configuration file <filename>%1</filename> is damaged"
+msgstr ""
 
-#: kded/engine/backends/cryfs/cryfsbackend.cpp:162
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:168
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Make sure you entered the right password. If you’re sure you did, check the "
+"CryFS configuration file <filename>%1</filename> for damage"
+msgstr ""
+
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:173
 #, kde-format
 msgid "The installed version of cryfs is too old to unlock this vault."
 msgstr ""
 "Versiunea instalată de CryFS e prea veche pentru a descuia această boltă."
 
-#: kded/engine/backends/cryfs/cryfsbackend.cpp:169
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:180
 #: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:120
 #, kde-format
 msgid "Unable to perform the operation (error code %1)."
@@ -630,6 +639,9 @@ msgstr "Deblochează bolta"
 #, kde-format
 msgid "Configure Vault…"
 msgstr "Configurare boltă…"
+
+#~ msgid "You entered the wrong password"
+#~ msgstr "Ați introdus parola greșită"
 
 #~ msgctxt "@action Action to mount a vault"
 #~ msgid "Open this Plasma Vault"

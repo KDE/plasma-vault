@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:09+0000\n"
+"POT-Creation-Date: 2026-12-11 01:08+0000\n"
 "PO-Revision-Date: 2026-01-15 13:37+0100\n"
 "Last-Translator:  Vít Pelčák <vit@pelcak.org>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -43,12 +43,12 @@ msgstr "%1: %2"
 msgid "Failed to create directories, check your permissions"
 msgstr "Nepodařilo se vytvořit adresáře, zkontrolujte oprávnění"
 
-#: kded/engine/backends/cryfs/cryfsbackend.cpp:131
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:136
 #, kde-format
 msgid "Upgrade the vault?"
 msgstr "Zavřít sejf?"
 
-#: kded/engine/backends/cryfs/cryfsbackend.cpp:132
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:137
 #, kde-format
 msgid ""
 "This vault was created with an older version of cryfs and needs to be "
@@ -66,7 +66,7 @@ msgstr ""
 "\n"
 "Chcete provést aktualizaci nyní?"
 
-#: kded/engine/backends/cryfs/cryfsbackend.cpp:136
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:141
 #, kde-format
 msgid ""
 "The vault needs to be upgraded before it can be unlocked with this version "
@@ -74,23 +74,32 @@ msgid ""
 msgstr ""
 "Sejf je třeba upgradovat, než jej bude možné odemknout s touto verzí cryfs"
 
-#: kded/engine/backends/cryfs/cryfsbackend.cpp:150
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:155
 #: kded/engine/fusebackend_p.cpp:45
 #, kde-format
 msgid "The mount point directory is not empty; refusing to unlock the vault"
 msgstr "Adresář přípojného bodu není prázdný. Odemčení sejfu bylo zamítnuto."
 
-#: kded/engine/backends/cryfs/cryfsbackend.cpp:158
-#, kde-format
-msgid "You entered the wrong password"
-msgstr "Zadali jste neplatné heslo"
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:163
+#, kde-kuit-format
+msgctxt "@info"
+msgid "The CryFS configuration file <filename>%1</filename> is damaged"
+msgstr ""
 
-#: kded/engine/backends/cryfs/cryfsbackend.cpp:162
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:168
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Make sure you entered the right password. If you’re sure you did, check the "
+"CryFS configuration file <filename>%1</filename> for damage"
+msgstr ""
+
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:173
 #, kde-format
 msgid "The installed version of cryfs is too old to unlock this vault."
 msgstr "Nainstalovaná verze cryfs je pro odemčení tohoto sejfu příliš stará."
 
-#: kded/engine/backends/cryfs/cryfsbackend.cpp:169
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:180
 #: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:120
 #, kde-format
 msgid "Unable to perform the operation (error code %1)."
@@ -627,3 +636,6 @@ msgstr "Odemknout sejf"
 #, kde-format
 msgid "Configure Vault…"
 msgstr "Nastavit sejf…"
+
+#~ msgid "You entered the wrong password"
+#~ msgstr "Zadali jste neplatné heslo"

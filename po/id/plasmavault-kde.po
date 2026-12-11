@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-vault\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:09+0000\n"
+"POT-Creation-Date: 2026-12-11 01:08+0000\n"
 "PO-Revision-Date: 2022-09-20 21:15+0700\n"
 "Last-Translator: Linerly <linerly@protonmail.com>\n"
 "Language-Team: Indonesian <kde-i18n-doc@kde.org>\n"
@@ -47,12 +47,12 @@ msgstr "%1: %2"
 msgid "Failed to create directories, check your permissions"
 msgstr "Gagal menciptakan direktori, periksa perizinan Anda"
 
-#: kded/engine/backends/cryfs/cryfsbackend.cpp:131
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:136
 #, kde-format
 msgid "Upgrade the vault?"
 msgstr "Tingkatkan vault?"
 
-#: kded/engine/backends/cryfs/cryfsbackend.cpp:132
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:137
 #, kde-format
 msgid ""
 "This vault was created with an older version of cryfs and needs to be "
@@ -71,7 +71,7 @@ msgstr ""
 "\n"
 "Apakah Anda ingin melakukan peningkatan sekarang?"
 
-#: kded/engine/backends/cryfs/cryfsbackend.cpp:136
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:141
 #, fuzzy, kde-format
 #| msgid ""
 #| "The vault needs to be upgraded before it can be opened with this version "
@@ -82,25 +82,34 @@ msgid ""
 msgstr ""
 "Vault perlu ditingkatkan sebelum itu bisa dibuka dengan versinya cryfs ini"
 
-#: kded/engine/backends/cryfs/cryfsbackend.cpp:150
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:155
 #: kded/engine/fusebackend_p.cpp:45
 #, fuzzy, kde-format
 #| msgid "The mount point directory is not empty, refusing to open the vault"
 msgid "The mount point directory is not empty; refusing to unlock the vault"
 msgstr "Titik kait direktori tidak kosong, tidak dapat membuka vault"
 
-#: kded/engine/backends/cryfs/cryfsbackend.cpp:158
-#, kde-format
-msgid "You entered the wrong password"
-msgstr "Anda memasukkan sandi yang salah"
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:163
+#, kde-kuit-format
+msgctxt "@info"
+msgid "The CryFS configuration file <filename>%1</filename> is damaged"
+msgstr ""
 
-#: kded/engine/backends/cryfs/cryfsbackend.cpp:162
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:168
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Make sure you entered the right password. If you’re sure you did, check the "
+"CryFS configuration file <filename>%1</filename> for damage"
+msgstr ""
+
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:173
 #, fuzzy, kde-format
 #| msgid "The installed version of cryfs is too old to open this vault."
 msgid "The installed version of cryfs is too old to unlock this vault."
 msgstr "Versinya cryfs yang terinstal terlalu lawas untuk membuka vault ini."
 
-#: kded/engine/backends/cryfs/cryfsbackend.cpp:169
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:180
 #: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:120
 #, kde-format
 msgid "Unable to perform the operation (error code %1)."
@@ -661,6 +670,9 @@ msgstr "Tutup si vault"
 #| msgid "Configure Vault..."
 msgid "Configure Vault…"
 msgstr "Konfigurasikan Vault..."
+
+#~ msgid "You entered the wrong password"
+#~ msgstr "Anda memasukkan sandi yang salah"
 
 #~ msgctxt "@action Action to mount a vault"
 #~ msgid "Open this Plasma Vault"

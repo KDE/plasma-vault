@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-vault\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:09+0000\n"
+"POT-Creation-Date: 2026-12-11 01:08+0000\n"
 "PO-Revision-Date: 2025-09-24 16:35+0300\n"
 "Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -23,7 +23,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action Action to unmount a vault"
 msgid "Lock this Plasma Vault"
-msgstr "Slēgt šo „Plasma“ seifu"
+msgstr "Aizslēgt šo „Plasma“ seifu"
 
 #: fileitemplugin/plasmavaultfileitemaction.cpp:79
 #, kde-format
@@ -44,12 +44,12 @@ msgstr "%1: %2"
 msgid "Failed to create directories, check your permissions"
 msgstr "Neizdevās izveidot mapes, pārbaudiet piekļuves tiesības"
 
-#: kded/engine/backends/cryfs/cryfsbackend.cpp:131
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:136
 #, kde-format
 msgid "Upgrade the vault?"
 msgstr "Vai atjaunināt šo seifu?"
 
-#: kded/engine/backends/cryfs/cryfsbackend.cpp:132
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:137
 #, kde-format
 msgid ""
 "This vault was created with an older version of cryfs and needs to be "
@@ -67,30 +67,39 @@ msgstr ""
 "\n"
 "Vai vēlaties veikt seifa atjaunināšanu?"
 
-#: kded/engine/backends/cryfs/cryfsbackend.cpp:136
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:141
 #, kde-format
 msgid ""
 "The vault needs to be upgraded before it can be unlocked with this version "
 "of cryfs"
 msgstr "Seifs ir jāatjaunina pirms to var atslēgt ar šo „cryfs“ versiju"
 
-#: kded/engine/backends/cryfs/cryfsbackend.cpp:150
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:155
 #: kded/engine/fusebackend_p.cpp:45
 #, kde-format
 msgid "The mount point directory is not empty; refusing to unlock the vault"
 msgstr "Montēšanas punkta mape nav tukša, seifs netiks atslēgts"
 
-#: kded/engine/backends/cryfs/cryfsbackend.cpp:158
-#, kde-format
-msgid "You entered the wrong password"
-msgstr "Ievadījāt nepareizu paroli"
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:163
+#, kde-kuit-format
+msgctxt "@info"
+msgid "The CryFS configuration file <filename>%1</filename> is damaged"
+msgstr ""
 
-#: kded/engine/backends/cryfs/cryfsbackend.cpp:162
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:168
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Make sure you entered the right password. If you’re sure you did, check the "
+"CryFS configuration file <filename>%1</filename> for damage"
+msgstr ""
+
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:173
 #, kde-format
 msgid "The installed version of cryfs is too old to unlock this vault."
 msgstr "Instalētā „cryfs“ versija ir pārāk veca šī seifa atslēgšanai."
 
-#: kded/engine/backends/cryfs/cryfsbackend.cpp:169
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:180
 #: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:120
 #, kde-format
 msgid "Unable to perform the operation (error code %1)."
@@ -158,7 +167,7 @@ msgstr "Mape jau satur šifrētus datus"
 msgid ""
 "You need to select empty directories for the encrypted storage and for the "
 "mount point"
-msgstr "Atlasiet tukšu mapi šifrētai krātuvei un montēšanas punktam"
+msgstr "Šifrētajai krātuvei un montēšanas punktam jāatlasa tukšas mapes"
 
 #: kded/engine/fusebackend_p.cpp:137
 #, kde-format
@@ -198,7 +207,7 @@ msgstr "Konfigurētā aizmugursistēma neeksistē: %1"
 #: kded/engine/vault.cpp:278
 #, kde-format
 msgid "Mount point is not specified"
-msgstr "Piemontēšanas punkts nav noteikts"
+msgstr "Montēšanas punkts nav norādīts"
 
 #: kded/engine/vault.cpp:283
 #, kde-format
@@ -304,7 +313,7 @@ msgstr ""
 #: kded/ui/activitieslinkingwidget.ui:32
 #, kde-format
 msgid "Limit to the selected activities:"
-msgstr "Ierobežot uz atlasītajām aktivitātēm:"
+msgstr "Ierobežot ar atlasītajām aktivitātēm:"
 
 #: kded/ui/backendchooserwidget.cpp:74
 #, kde-format
@@ -600,7 +609,7 @@ msgstr "Nav sagatavots neviens seifs"
 #: plasma/package/contents/ui/VaultItem.qml:42
 #, kde-format
 msgid "Lock Vault"
-msgstr "Slēgt seifu"
+msgstr "Aizslēgt seifu"
 
 #: plasma/package/contents/ui/VaultItem.qml:42
 #, kde-format
@@ -615,7 +624,7 @@ msgstr "Rādīt datņu pārvaldniekā"
 #: plasma/package/contents/ui/VaultItem.qml:64
 #, kde-format
 msgid "Forcefully Lock Vault"
-msgstr "Piespiedu slēgt seifu"
+msgstr "Piespiedu kārtā aizslēgt seifu"
 
 #: plasma/package/contents/ui/VaultItem.qml:64
 #, kde-format
@@ -626,6 +635,9 @@ msgstr "Atslēgt seifu"
 #, kde-format
 msgid "Configure Vault…"
 msgstr "Konfigurēt seifu..."
+
+#~ msgid "You entered the wrong password"
+#~ msgstr "Ievadījāt nepareizu paroli"
 
 #~ msgctxt "@action Action to mount a vault"
 #~ msgid "Open this Plasma Vault"
