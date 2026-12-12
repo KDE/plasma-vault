@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-vault\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:08+0000\n"
-"PO-Revision-Date: 2025-09-19 07:16+0200\n"
+"PO-Revision-Date: 2026-12-11 05:45+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.7\n"
+"X-Generator: Poedit 3.10\n"
 
 #: fileitemplugin/plasmavaultfileitemaction.cpp:78
 #, kde-format
@@ -83,7 +83,7 @@ msgstr "მისამაგრებელი საქაღალდე ც�
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The CryFS configuration file <filename>%1</filename> is damaged"
-msgstr ""
+msgstr "CryFS-ის კონფიგურაციის ფაილი <filename>%1</filename> დაზიანებულია"
 
 #: kded/engine/backends/cryfs/cryfsbackend.cpp:168
 #, kde-kuit-format
@@ -92,6 +92,9 @@ msgid ""
 "Make sure you entered the right password. If you’re sure you did, check the "
 "CryFS configuration file <filename>%1</filename> for damage"
 msgstr ""
+"დარწმუნდით, რომ შეიყვანეთ სწორი პაროლი. თუ დარწმუნებული ბრძანდებით, რომ "
+"პაროლი სწორია, შეამოწმეთ, ხომ არაა CryFS-ის კონფიგურაციის ფაილი, <filename>"
+"%1</filename>, დაზიანებული"
 
 #: kded/engine/backends/cryfs/cryfsbackend.cpp:173
 #, kde-format

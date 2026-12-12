@@ -1,15 +1,15 @@
 # Spanish translations for plasmavault-kde.po package.
-# Copyright (C) 2017-2025 This file is copyright:
+# Copyright (C) 2017-2026 This file is copyright:
 # This file is distributed under the same license as the plasma-vault package.
 # Automatically generated, 2017.
 #
-# SPDX-FileCopyrightText: 2017, 2018, 2019, 2020, 2021, 2025 Eloy Cuadra <ecuadra@eloihr.net>
+# SPDX-FileCopyrightText: 2017-2021, 2025-2026 Eloy Cuadra <ecuadra@eloihr.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasmavault-kde\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:08+0000\n"
-"PO-Revision-Date: 2025-09-20 14:52+0100\n"
+"PO-Revision-Date: 2026-12-11 16:44+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 25.08.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: fileitemplugin/plasmavaultfileitemaction.cpp:78
 #, kde-format
@@ -90,6 +90,7 @@ msgstr ""
 msgctxt "@info"
 msgid "The CryFS configuration file <filename>%1</filename> is damaged"
 msgstr ""
+"El archivo de configuración de CryFS <filename>%1</filename> está dañado"
 
 #: kded/engine/backends/cryfs/cryfsbackend.cpp:168
 #, kde-kuit-format
@@ -98,6 +99,9 @@ msgid ""
 "Make sure you entered the right password. If you’re sure you did, check the "
 "CryFS configuration file <filename>%1</filename> for damage"
 msgstr ""
+"Asegúrese de que ha introducido la contraseña correcta. Si tiene la "
+"seguridad de haberlo hecho, compruebe si el archivo de configuración de "
+"CryFS <filename>%1</filename> está dañado."
 
 #: kded/engine/backends/cryfs/cryfsbackend.cpp:173
 #, kde-format
@@ -653,6 +657,3 @@ msgstr "Abrir la caja fuerte"
 #, kde-format
 msgid "Configure Vault…"
 msgstr "Configurar la caja fuerte…"
-
-#~ msgid "You entered the wrong password"
-#~ msgstr "Ha introducido una contraseña incorrecta"
