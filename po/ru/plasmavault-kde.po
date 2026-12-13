@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:08+0000\n"
-"PO-Revision-Date: 2026-10-04 09:08+0200\n"
-"Last-Translator: Alexander Yavorskiy <kekcuha@gmail.com>\n"
+"PO-Revision-Date: 2026-12-12 07:49+0200\n"
+"Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
@@ -89,7 +89,7 @@ msgstr ""
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The CryFS configuration file <filename>%1</filename> is damaged"
-msgstr ""
+msgstr "Файл конфигурации CryFS <filename>%1</filename> повреждён"
 
 #: kded/engine/backends/cryfs/cryfsbackend.cpp:168
 #, kde-kuit-format
@@ -98,6 +98,8 @@ msgid ""
 "Make sure you entered the right password. If you’re sure you did, check the "
 "CryFS configuration file <filename>%1</filename> for damage"
 msgstr ""
+"Убедитесь, что пароль введён правильно. Если вы в этом уверены, проверьте, "
+"не повреждён ли файл конфигурации CryFS <filename>%1</filename>"
 
 #: kded/engine/backends/cryfs/cryfsbackend.cpp:173
 #, kde-format

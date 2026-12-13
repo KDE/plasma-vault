@@ -81,7 +81,7 @@ msgstr "挂载点目录不是空的；拒绝解锁保险库"
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The CryFS configuration file <filename>%1</filename> is damaged"
-msgstr ""
+msgstr "CryFS 配置文件 <filename>%1</filename> 已损坏"
 
 #: kded/engine/backends/cryfs/cryfsbackend.cpp:168
 #, kde-kuit-format
@@ -90,6 +90,8 @@ msgid ""
 "Make sure you entered the right password. If you’re sure you did, check the "
 "CryFS configuration file <filename>%1</filename> for damage"
 msgstr ""
+"请确保您输入了正确的密码。如果您确定密码无误，请检查 CryFS 配置文件 "
+"<filename>%1</filename> 是否损坏"
 
 #: kded/engine/backends/cryfs/cryfsbackend.cpp:173
 #, kde-format
@@ -622,6 +624,3 @@ msgstr "解锁保险库"
 #, kde-format
 msgid "Configure Vault…"
 msgstr "配置保险库…"
-
-#~ msgid "You entered the wrong password"
-#~ msgstr "您输入了错误的密码"

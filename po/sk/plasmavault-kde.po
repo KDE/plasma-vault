@@ -84,7 +84,7 @@ msgstr "Adresár prípojného bodu nie je prázdny, odmietam otvoriť trezor"
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The CryFS configuration file <filename>%1</filename> is damaged"
-msgstr ""
+msgstr "Konfiguračný súbor CryFS <filename>%1</filename> je poškodený"
 
 #: kded/engine/backends/cryfs/cryfsbackend.cpp:168
 #, kde-kuit-format
@@ -93,6 +93,9 @@ msgid ""
 "Make sure you entered the right password. If you’re sure you did, check the "
 "CryFS configuration file <filename>%1</filename> for damage"
 msgstr ""
+"Skontrolujte, či ste zadali správne heslo. Ak ste si istí, že áno, "
+"skontrolujte, či nie je poškodený konfiguračný súbor CryFS <filename>%1</"
+"filename>"
 
 #: kded/engine/backends/cryfs/cryfsbackend.cpp:173
 #, kde-format

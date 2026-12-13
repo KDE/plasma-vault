@@ -640,6 +640,3 @@ msgstr "Lås opp datakvelv"
 #, kde-format
 msgid "Configure Vault…"
 msgstr "Set opp datakvelv …"
-
-#~ msgid "You entered the wrong password"
-#~ msgstr "Feil passord"

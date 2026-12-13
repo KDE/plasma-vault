@@ -84,7 +84,7 @@ msgstr "Ulaniş nuqtasi jildi böş emas; seyfni qulfdan çiqariş rad etilmoqda
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The CryFS configuration file <filename>%1</filename> is damaged"
-msgstr ""
+msgstr "<filename>%1</filename> CryFS konfiguratsiya fayli şikastlangan"
 
 #: kded/engine/backends/cryfs/cryfsbackend.cpp:168
 #, kde-kuit-format
@@ -93,6 +93,9 @@ msgid ""
 "Make sure you entered the right password. If you’re sure you did, check the "
 "CryFS configuration file <filename>%1</filename> for damage"
 msgstr ""
+"Töğri parol kiritganingizga işonç hosil qiling. Agar işonçingiz komil bölsa, "
+"<filename>%1</filename> CryFS konfiguratsiya faylini şikastlanganlikka "
+"tekşiring"
 
 #: kded/engine/backends/cryfs/cryfsbackend.cpp:173
 #, kde-format
