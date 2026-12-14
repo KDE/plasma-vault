@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-vault\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:08+0000\n"
-"PO-Revision-Date: 2025-09-26 00:00+0300\n"
+"PO-Revision-Date: 2026-12-13 02:29+0200\n"
 "Last-Translator: Moo\n"
 "Language-Team: lt\n"
 "Language: lt\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : n%10>=2 && (n%100<10 || n"
 "%100>=20) ? 1 : n%10==0 || (n%100>10 && n%100<20) ? 2 : 3);\n"
-"X-Generator: Poedit 3.6\n"
+"X-Generator: Poedit 3.10\n"
 
 #: fileitemplugin/plasmavaultfileitemaction.cpp:78
 #, kde-format
@@ -87,7 +87,7 @@ msgstr "Prijungimo taško katalogas nėra tuščias, atsisakoma atrakinti slėpt
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The CryFS configuration file <filename>%1</filename> is damaged"
-msgstr ""
+msgstr "CryFS konfigūracijos failas <filename>%1</filename> yra pažeistas"
 
 #: kded/engine/backends/cryfs/cryfsbackend.cpp:168
 #, kde-kuit-format
@@ -96,6 +96,9 @@ msgid ""
 "Make sure you entered the right password. If you’re sure you did, check the "
 "CryFS configuration file <filename>%1</filename> for damage"
 msgstr ""
+"Įsitikinkite, kad įvedėte teisingą slaptažodį. Jei esate tikri, kad "
+"slaptažodį įvedėte teisingai, patikrinkite, ar nėra pažeistas CryFS "
+"konfigūracijos failas <filename>%1</filename>"
 
 #: kded/engine/backends/cryfs/cryfsbackend.cpp:173
 #, kde-format

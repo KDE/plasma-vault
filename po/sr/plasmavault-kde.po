@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: plasmavault-kde\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:08+0000\n"
-"PO-Revision-Date: 2026-10-04 12:24+0200\n"
+"PO-Revision-Date: 2026-12-13 15:12+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr\n"
@@ -85,7 +85,7 @@ msgstr "Фасцикла за тачку монтирања није празн�
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The CryFS configuration file <filename>%1</filename> is damaged"
-msgstr ""
+msgstr "Поставни фајл криФС‑а <filename>%1</filename> је оштећен"
 
 #: kded/engine/backends/cryfs/cryfsbackend.cpp:168
 #, kde-kuit-format
@@ -94,6 +94,8 @@ msgid ""
 "Make sure you entered the right password. If you’re sure you did, check the "
 "CryFS configuration file <filename>%1</filename> for damage"
 msgstr ""
+"Проверите да ли сте унели тачну лозинку. Ако сте сигурни да јесте, проверите "
+"да ли је поставни фајл криФС‑а <filename>%1</filename> оштећен"
 
 #: kded/engine/backends/cryfs/cryfsbackend.cpp:173
 #, kde-format
@@ -632,6 +634,3 @@ msgstr "Откључај трезор"
 #, kde-format
 msgid "Configure Vault…"
 msgstr "Подеси трезор…"
-
-#~ msgid "You entered the wrong password"
-#~ msgstr "Унели сте погрешну лозинку"
