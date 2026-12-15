@@ -3,13 +3,14 @@
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasūns <toms.trasuns@posteo.net>
 # Māris Nartišs <maris.kde@gmail.com>, 2024.
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-vault\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:08+0000\n"
-"PO-Revision-Date: 2025-09-24 16:35+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:39+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -84,7 +85,7 @@ msgstr "Montēšanas punkta mape nav tukša, seifs netiks atslēgts"
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The CryFS configuration file <filename>%1</filename> is damaged"
-msgstr ""
+msgstr "„CryFS“ konfigurācijas datne <filename>%1</filename> ir bojāta"
 
 #: kded/engine/backends/cryfs/cryfsbackend.cpp:168
 #, kde-kuit-format
@@ -93,6 +94,9 @@ msgid ""
 "Make sure you entered the right password. If you’re sure you did, check the "
 "CryFS configuration file <filename>%1</filename> for damage"
 msgstr ""
+"Pārliecinieties, ka ievadījāt pareizo paroli. Ja parole ir pareiza, "
+"pārbaudiet, vai „CryFS“ konfigurācijas datne <filename>%1</filename> nav "
+"bojāta"
 
 #: kded/engine/backends/cryfs/cryfsbackend.cpp:173
 #, kde-format
