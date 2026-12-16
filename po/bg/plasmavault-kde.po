@@ -647,6 +647,3 @@ msgstr "Отключване на трезор"
 #, kde-format
 msgid "Configure Vault…"
 msgstr "Конфигуриране на трезор…"
-
-#~ msgid "You entered the wrong password"
-#~ msgstr "Въведохте грешна парола"

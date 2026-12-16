@@ -1,20 +1,20 @@
 # Copyright (C) 2024 This file is copyright:
 # This file is distributed under the same license as the plasma-vault package.
 #
-# SPDX-FileCopyrightText: 2024, 2025 Yaron Shahrabani <sh.yaron@gmail.com>
+# SPDX-FileCopyrightText: 2024-2026 Yaron Shahrabani <sh.yaron@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-vault\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:08+0000\n"
-"PO-Revision-Date: 2025-09-19 08:03+0300\n"
+"PO-Revision-Date: 2026-12-15 09:41+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
-"Language-Team: צוות התרגום של KDE ישראל\n"
+"Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.08.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 "Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
 "n % 10 == 0) ? 2 : 3));\n"
 
@@ -84,7 +84,7 @@ msgstr "תיקיית נקודת העגינה לא ריקה, שחרור נעיל�
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The CryFS configuration file <filename>%1</filename> is damaged"
-msgstr ""
+msgstr "קובץ ההגדרות <filename>%1</filename> של CryFS פגום"
 
 #: kded/engine/backends/cryfs/cryfsbackend.cpp:168
 #, kde-kuit-format
@@ -93,6 +93,8 @@ msgid ""
 "Make sure you entered the right password. If you’re sure you did, check the "
 "CryFS configuration file <filename>%1</filename> for damage"
 msgstr ""
+"נא לוודא שמילאת את הסיסמה הנכונה. אם ברור לך שכן, יש לוודא שקובץ ההגדרות של "
+"CryFS ‏<filename>%1</filename> לא פגום."
 
 #: kded/engine/backends/cryfs/cryfsbackend.cpp:173
 #, kde-format
