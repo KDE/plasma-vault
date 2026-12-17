@@ -9,8 +9,6 @@ set(PROJECT_VERSION "6.8.80")
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-set(PLASMAVAULT_VERSION "0.1")
-
 # We don't build in-source
 if ("${CMAKE_SOURCE_DIR}" STREQUAL "${CMAKE_BINARY_DIR}")
     message(
