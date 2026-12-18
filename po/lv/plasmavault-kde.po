@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: plasma-vault\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:08+0000\n"
-"PO-Revision-Date: 2026-12-13 10:39+0200\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -401,7 +401,7 @@ msgstr "Atslēgt „Plasma“ seifu „%1“"
 #: kded/ui/mountdialog.cpp:29
 #, kde-format
 msgid "Details…"
-msgstr "Informācija..."
+msgstr "Informācija…"
 
 #: kded/ui/mountdialog.cpp:38
 #, kde-format
@@ -492,7 +492,7 @@ msgstr ""
 #: kded/ui/vaultconfigurationdialog.cpp:47
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: kded/ui/vaultconfigurationdialog.cpp:49
 #, kde-format
@@ -603,7 +603,7 @@ msgstr "Atpakaļ"
 #: plasma/package/contents/ui/main.qml:53
 #, kde-format
 msgid "Create a New Vault…"
-msgstr "Izveidot jaunu seifu..."
+msgstr "Izveidot jaunu seifu…"
 
 #: plasma/package/contents/ui/main.qml:104
 #, kde-format
@@ -638,7 +638,7 @@ msgstr "Atslēgt seifu"
 #: plasma/package/contents/ui/VaultItem.qml:75
 #, kde-format
 msgid "Configure Vault…"
-msgstr "Konfigurēt seifu..."
+msgstr "Konfigurēt seifu…"
 
 #~ msgid "You entered the wrong password"
 #~ msgstr "Ievadījāt nepareizu paroli"
