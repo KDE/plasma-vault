@@ -15,6 +15,8 @@
 // We mean it.
 //
 
+#pragma once
+
 #include <type_traits>
 
 #include "../cxxutils_p.h"

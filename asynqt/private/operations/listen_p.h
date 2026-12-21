@@ -15,6 +15,8 @@
 // We mean it.
 //
 
+#pragma once
+
 #include "../utils_p.h"
 
 namespace AsynQt

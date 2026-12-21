@@ -15,6 +15,8 @@
 // We mean it.
 //
 
+#pragma once
+
 #include "../cxxutils_p.h"
 #include "../utils_p.h"
 

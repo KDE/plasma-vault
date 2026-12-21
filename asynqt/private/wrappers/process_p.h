@@ -15,6 +15,8 @@
 // We mean it.
 //
 
+#pragma once
+
 #include <asynqt/operations/transform.h>
 
 

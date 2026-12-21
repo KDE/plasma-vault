@@ -15,6 +15,8 @@
 // We mean it.
 //
 
+#pragma once
+
 namespace AsynQt
 {
 namespace detail
