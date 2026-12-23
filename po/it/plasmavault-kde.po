@@ -1,13 +1,13 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the plasmavault-kde package.
-# SPDX-FileCopyrightText: 2017, 2018, 2019, 2020, 2021, 2025 Luigi Toscano <luigi.toscano@tiscali.it>
+# SPDX-FileCopyrightText: 2017-2021, 2025-2026 Luigi Toscano <luigi.toscano@tiscali.it>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:08+0000\n"
-"PO-Revision-Date: 2025-09-20 21:43+0200\n"
+"PO-Revision-Date: 2026-12-13 21:57+0100\n"
 "Last-Translator: Luigi Toscano <luigi.toscano@tiscali.it>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 25.04.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: fileitemplugin/plasmavaultfileitemaction.cpp:78
 #, kde-format
@@ -88,6 +88,7 @@ msgstr ""
 msgctxt "@info"
 msgid "The CryFS configuration file <filename>%1</filename> is damaged"
 msgstr ""
+"Il file di configurazione <filename>%1</filename> di CryFS è danneggiato"
 
 #: kded/engine/backends/cryfs/cryfsbackend.cpp:168
 #, kde-kuit-format
@@ -96,6 +97,9 @@ msgid ""
 "Make sure you entered the right password. If you’re sure you did, check the "
 "CryFS configuration file <filename>%1</filename> for damage"
 msgstr ""
+"Assicurarsi di aver inserito la password corretta. Se non si è sicuri di "
+"averlo fatto, verificare la presenza di danni nel file di configurazione "
+"<filename>%1</filename>  di CryFS."
 
 #: kded/engine/backends/cryfs/cryfsbackend.cpp:173
 #, kde-format
