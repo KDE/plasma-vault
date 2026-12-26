@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: plasma-vault\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:08+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -251,7 +251,7 @@ msgstr "Nezināms seifs, to nevar aizslēgt."
 #: kded/engine/vault.cpp:494
 #, kde-format
 msgid "Unable to lock the vault because an application is using it"
-msgstr "Nevar aizslēgt seifu, jo to izmanto kāda cita programma"
+msgstr "Nevar aizslēgt seifu, jo to izmanto kāda cita lietotne"
 
 #: kded/engine/vault.cpp:516
 #, kde-format
@@ -261,7 +261,7 @@ msgstr "Neizdodas aizslēgt seifu, jo to izmanto „%1“"
 #: kded/engine/vault.cpp:540
 #, kde-format
 msgid "Failed to fetch the list of applications using this vault"
-msgstr "Neizdodas iegūt programmu sarakstu, kas lieto šo seifu"
+msgstr "Neizdodas iegūt lietotņu sarakstu, kas lieto šo seifu"
 
 #: kded/engine/vault.cpp:592
 #, kde-format
